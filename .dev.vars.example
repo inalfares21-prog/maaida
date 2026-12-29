@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local development.
+# Freebuff user ID (sub) that becomes the first administrator.
+# Sign in with Freebuff and read "Freebuff ID" in the app header or in
+# GET /api/auth/session under "freebuffId".
+ADMIN_FREEBUFF_SUB=""
